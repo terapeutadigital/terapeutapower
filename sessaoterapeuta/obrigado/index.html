@@ -164,10 +164,10 @@
 
 <script>
   // >>> Número do WhatsApp (55 + DDD + número, só dígitos) <<<
-  const WHATSAPP_NUMERO = "";
-  const MENSAGEM = "Olá! Acabei de me inscrever na Sessão Estratégica de Expansão Digital e quero priorizar meu atendimento.";
+  const WHATSAPP_NUMERO = "5511951761847";
+  const MENSAGEM = "Olá! Acabei de me inscrever e quero saber mais sobre a Sessão Estratégica de Expansão Digital!";
   {
-    const link = WHATSAPP_NUMERO ? "https://wa.me/" + WHATSAPP_NUMERO + "?text=" + encodeURIComponent(MENSAGEM) : "#";
+    const link = WHATSAPP_NUMERO ? "https://api.whatsapp.com/send/?phone=" + WHATSAPP_NUMERO + "&text=" + encodeURIComponent(MENSAGEM) : "#";
     document.querySelectorAll('.js-wpp').forEach(a => {
       a.href = link;
       if (WHATSAPP_NUMERO) { a.target = "_blank"; a.rel = "noopener"; }
