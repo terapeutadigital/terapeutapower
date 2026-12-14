@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sessão Estratégica de Expansão Digital | Daniela Campanholo</title>
+<meta name="claude:search" content="Página de captura escura com destaques em laranja e azul que convida terapeutas a agendar uma sessão estratégica gratuita de expansão digital. Traz hero com foto, faixa animada, três passos numerados, fluxo de anúncio até venda, cases de resultados e bio com números. Também chamada de landing page, página de agendamento ou página de aplicação.">
+<meta name="description" content="Sessão estratégica individual e gratuita para terapeutas transformarem seu conhecimento em um negócio digital lucrativo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#05070f;
+    --bg2:#0a0f1f;
+    --blue:#1f6bff;
+    --blue-glow:#3d8bff;
+    --orange:#f7881f;
+    --orange2:#ffb347;
+    --text:#e9ecf5;
+    --muted:#9aa3ba;
+    --green:#2fbf5b;
+    --green2:#5fe08a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{overflow-x:clip;font-family:'Plus Jakarta Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img{max-width:100%;display:block}
+  .wrap{width:100%;max-width:1140px;margin:0 auto;padding:0 24px}
+  .hl{color:var(--orange)}
+  .hl-blue{color:var(--blue-glow)}
+
+  /* ===== BOTÃO (pulsando) ===== */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(180deg,var(--green2),var(--green));color:#04140a;font-weight:800;font-size:15px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;padding:18px 34px;border-radius:999px;box-shadow:0 0 0 0 rgba(47,191,91,.6),0 10px 30px rgba(47,191,91,.25);animation:pulse 1.8s infinite;transition:transform .2s}
+  .btn:hover{transform:translateY(-2px) scale(1.02)}
+  .btn svg{width:18px;height:18px}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(47,191,91,.55),0 10px 30px rgba(47,191,91,.25)}70%{box-shadow:0 0 0 18px rgba(47,191,91,0),0 10px 30px rgba(47,191,91,.25)}100%{box-shadow:0 0 0 0 rgba(47,191,91,0),0 10px 30px rgba(47,191,91,.25)}}
+  .cta-center{text-align:center;margin-top:44px}
+
+  /* ===== TOPBAR ===== */
+  .topbar{background:var(--orange);color:#1a0d00;text-align:center;font-size:12.5px;font-weight:600;padding:9px 16px;letter-spacing:.02em}
+  .topbar b{font-weight:800}
+
+  /* ===== HERO ===== */
+  .hero{position:relative;min-height:calc(100vh - 37px);min-height:calc(100svh - 37px);display:flex;align-items:center;overflow:hidden;background:radial-gradient(ellipse at 75% 40%,rgba(31,107,255,.35),transparent 60%),linear-gradient(180deg,#060a18,#05070f)}
+  .hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 120px,rgba(61,139,255,.06) 120px 122px);pointer-events:none}
+  .hero-photo{position:absolute;right:0;top:0;bottom:0;width:56%;background:url('dani-palco.webp') center 20%/cover no-repeat;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 30%);mask-image:linear-gradient(90deg,transparent 0%,#000 30%)}
+  .hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--bg) 0%,transparent 25%)}
+  .hero .wrap{position:relative;z-index:2}
+  .hero-text{max-width:540px;padding:48px 0}
+  .tag{display:inline-block;border:1px solid rgba(247,136,31,.5);background:rgba(247,136,31,.08);color:var(--orange2);font-size:11.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:7px 14px;border-radius:6px;margin-bottom:22px}
+  .hero h1{font-size:clamp(34px,4.6vw,56px);line-height:1.04;font-weight:800;letter-spacing:-.02em;margin-bottom:20px}
+  .hero h1 span{color:var(--orange)}
+  .hero .lead{font-size:17px;color:#d5dbea;margin-bottom:14px}
+  .hero .lead b{color:#fff}
+  .hero .lead .hl{font-weight:700}
+  .hero .sub{font-size:14.5px;color:var(--muted);margin-bottom:28px}
+  .warn{display:flex;gap:8px;align-items:flex-start;font-size:12.5px;color:var(--muted);margin-top:20px;max-width:420px}
+  .warn i{font-style:normal;color:var(--orange)}
+
+  /* ===== MARQUEE ===== */
+  .marquee{background:var(--orange);overflow:hidden;white-space:nowrap;padding:12px 0;position:relative;z-index:3;transform:rotate(-1.2deg) scale(1.02);margin:-14px 0 0;box-shadow:0 10px 40px rgba(247,136,31,.25)}
+  .marquee-track{display:inline-block;animation:scroll 28s linear infinite}
+  .marquee span{font-weight:800;font-size:14px;letter-spacing:.22em;color:#1a0d00;text-transform:uppercase;padding:0 22px}
+  @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* ===== NÚMEROS ===== */
+  .numbers{padding:90px 0 40px;text-align:center}
+  .numbers-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;max-width:900px;margin:0 auto}
+  .num{padding:10px 20px;border-left:1px solid rgba(255,255,255,.08)}
+  .num:first-child{border-left:0}
+  .num strong{display:block;font-size:clamp(40px,5vw,60px);font-weight:800;color:var(--orange);line-height:1;letter-spacing:-.02em}
+  .num small{display:block;color:var(--muted);font-size:14px;margin-top:8px}
+
+  /* ===== DEPOIMENTOS ===== */
+  .proof{padding:70px 0 100px;position:relative}
+  .pill{display:inline-block;border:1px solid rgba(255,255,255,.2);border-radius:999px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);padding:6px 16px;margin-bottom:18px}
+  .section-title{font-size:clamp(26px,3.4vw,38px);font-weight:800;line-height:1.15;letter-spacing:-.01em;text-align:center;max-width:760px;margin:0 auto}
+  .section-title span{color:var(--orange)}
+  .proof .center{text-align:center}
+  .proof-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
+  .proof-card{background:#fff;color:#111;border-radius:14px;padding:10px;aspect-ratio:4/5;display:flex;flex-direction:column}
+  .proof-slot{flex:1;border:2px dashed #c9cfdc;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#6b7387;font-size:13px;padding:16px;gap:8px;background:#f5f7fb}
+  .proof-slot b{color:#222;font-size:14px}
+  /* para usar print real: troque .proof-slot por <img src="depoimento-1.webp" alt="Depoimento"> */
+  .proof-card img{width:100%;height:100%;object-fit:cover;border-radius:10px}
+
+  /* ===== PARA VOCÊ ===== */
+  .foryou{position:relative;padding:100px 0;background:linear-gradient(100deg,#0b1a44 0%,#1f4fd1 55%,#3d8bff 100%);overflow:hidden}
+  .foryou::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 15% 20%,rgba(255,255,255,.12),transparent 40%)}
+  .foryou .wrap{position:relative;display:grid;grid-template-columns:1fr 1.15fr;gap:60px;align-items:center}
+  .foryou-photo{border-radius:20px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);aspect-ratio:9/10}
+  .foryou-photo img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
+  .foryou h2{font-size:clamp(28px,3.4vw,40px);font-weight:800;line-height:1.1;margin-bottom:28px;color:#fff}
+  .foryou h2 span{color:var(--orange2)}
+  .checks{list-style:none;display:flex;flex-direction:column;gap:16px}
+  .checks li{display:flex;gap:14px;font-size:16px;color:#e8eeff}
+  .checks li b{color:#fff}
+  .checks .ck{flex:0 0 24px;height:24px;border-radius:50%;background:var(--orange);display:flex;align-items:center;justify-content:center;margin-top:1px}
+  .checks .ck svg{width:13px;height:13px}
+  .foryou .btn{margin-top:36px}
+
+  /* ===== CLAREZA ===== */
+  .clarity{padding:110px 0;background:radial-gradient(ellipse at 50% 0%,rgba(247,136,31,.12),transparent 60%),var(--bg)}
+  .clarity-grid{display:grid;grid-template-columns:repeat(3,1fr);margin-top:60px;border-top:1px solid rgba(255,255,255,.08)}
+  .clar{padding:40px 32px 10px;border-left:1px solid rgba(255,255,255,.08)}
+  .clar:first-child{border-left:0}
+  .clar .ico{width:54px;height:54px;border-radius:14px;background:linear-gradient(135deg,var(--orange),#d8600a);display:flex;align-items:center;justify-content:center;margin-bottom:22px;box-shadow:0 10px 30px rgba(247,136,31,.35)}
+  .clar .ico svg{width:26px;height:26px;stroke:#1a0d00}
+  .clar h3{font-size:15px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;margin-bottom:10px}
+  .clar p{color:var(--muted);font-size:15px}
+
+  /* ===== ATENÇÃO ===== */
+  .attention{position:relative;padding:110px 0;overflow:hidden;background:#070b18}
+  .attention-bg{position:absolute;inset:0;background:url('dani-pensativa.webp') right 30%/62% auto no-repeat;opacity:.4;-webkit-mask-image:linear-gradient(90deg,transparent 30%,#000 80%);mask-image:linear-gradient(90deg,transparent 30%,#000 80%)}
+  .attention .wrap{position:relative}
+  .attention-text{max-width:600px}
+  .attention h2{font-size:clamp(48px,7vw,84px);font-weight:800;color:var(--orange);letter-spacing:-.02em;line-height:1;margin-bottom:26px}
+  .attention p{font-size:17px;color:#cfd5e4;margin-bottom:16px}
+  .attention p b{color:#fff}
+  .attention .btn{margin-top:20px}
+
+  /* ===== BIO ===== */
+  .bio{position:relative;padding:110px 0 0;overflow:hidden;background:linear-gradient(180deg,#05070f 0%,#0a1330 100%)}
+  .bio .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:end;position:relative;z-index:2}
+  .bio-big{position:absolute;right:0;top:40px;font-size:clamp(120px,17vw,240px);font-weight:800;line-height:.82;color:rgba(61,139,255,.12);letter-spacing:-.04em;text-align:right;z-index:1;pointer-events:none}
+  .bio-text{padding-bottom:110px}
+  .bio .kicker{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--orange);font-weight:700;margin-bottom:14px}
+  .bio h2{font-size:clamp(30px,3.6vw,44px);line-height:1.08;font-weight:800;margin-bottom:24px}
+  .bio h2 span{color:var(--orange)}
+  .bio p{color:#c4cbdc;font-size:15.5px;margin-bottom:14px}
+  .bio p b{color:#fff}
+  .bio .btn{margin-top:20px}
+  .bio-photo{position:relative;align-self:stretch;min-height:560px}
+  .bio-photo img{position:absolute;bottom:0;left:0;width:100%;height:100%;object-fit:cover;object-position:center top;-webkit-mask-image:linear-gradient(0deg,transparent 0%,#000 22%);mask-image:linear-gradient(0deg,transparent 0%,#000 22%);border-radius:24px 24px 0 0}
+
+
+  .proof-sub{text-align:center;color:var(--muted);max-width:640px;margin:16px auto 0;font-size:16px}
+  .clar .n{font-size:56px;font-weight:800;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--orange);margin-bottom:18px}
+  .clar h3{text-transform:none!important;letter-spacing:0!important;font-size:19px!important}
+  .bio-role{font-size:19px!important;color:#fff!important;font-weight:600;margin:-14px 0 22px!important}
+  .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0;padding:22px 0;border-top:1px solid rgba(255,255,255,.1);border-bottom:1px solid rgba(255,255,255,.1)}
+  .stats strong{display:block;font-size:clamp(22px,2.6vw,30px);color:var(--orange);font-weight:800;white-space:nowrap;line-height:1.1}
+  .stats small{display:block;color:var(--muted);font-size:13px;margin-top:6px;line-height:1.35}
+  .quote{font-size:19px!important;color:#fff!important;font-weight:700;border-left:3px solid var(--orange);padding-left:16px;margin-top:22px!important}
+  @media (max-width:720px){.stats{gap:10px}.stats small{font-size:12px}.clar .n{font-size:44px}}
+
+  .flow{display:flex;align-items:center;justify-content:center;gap:18px;margin:48px auto 40px;flex-wrap:wrap}
+  .flow-step{display:flex;flex-direction:column;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#cfd5e4}
+  .flow-ico{width:72px;height:72px;border-radius:50%;border:1.5px solid rgba(247,136,31,.6);background:rgba(247,136,31,.08);display:flex;align-items:center;justify-content:center;color:var(--orange)}
+  .flow-ico svg{width:34px;height:34px}
+  .flow-arrow{font-size:26px;color:var(--orange);margin-bottom:28px}
+  .cases{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;max-width:700px;margin:0 auto}
+  .case{margin:0;border-radius:14px;overflow:hidden;border:1px solid rgba(247,136,31,.35);box-shadow:0 20px 50px rgba(0,0,0,.5);background:#000}
+  .case img{width:100%;height:auto}
+  .bio-photo img{object-position:center 15%!important}
+  @media (max-width:900px){.cases{grid-template-columns:1fr;max-width:620px;margin:0 auto}}
+  @media (max-width:720px){.flow{gap:4px;flex-wrap:nowrap}.flow-ico{width:50px;height:50px}.flow-ico svg{width:26px;height:26px}.flow-step{font-size:10.5px}.flow-arrow{font-size:15px;margin-bottom:22px}}
+
+  /* ===== UX MOBILE ===== */
+  .case{cursor:zoom-in}
+  .zoom-hint{display:none;text-align:center;color:var(--muted);font-size:13px;margin-top:14px}
+  .lightbox{position:fixed;inset:0;z-index:100;background:rgba(3,4,10,.97);display:none;align-items:center;justify-content:center;padding:16px}
+  .lb-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .lb-tip{display:none;position:absolute;bottom:24px;left:0;right:0;text-align:center;color:var(--muted);font-size:13px}
+  .lightbox.open{display:flex}
+  .lightbox img{max-width:100%;max-height:90vh;border-radius:10px}
+  @media (max-width:720px){.lightbox{padding:16px 0}.lb-scroll{padding:0 16px}.lightbox img{max-width:none;width:680px}.lb-tip{display:block}}
+  .lb-close{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:28px;line-height:1;cursor:pointer}
+  .sticky-cta{display:none}
+  a,button,[role=button]{-webkit-tap-highlight-color:transparent}
+  .btn:focus-visible,.case:focus-visible{outline:3px solid var(--orange2);outline-offset:3px}
+  @media (max-width:720px){
+    body{font-size:16px}
+    .zoom-hint{display:block}
+    .section-title{font-size:27px}
+    .proof-sub{font-size:15px}
+    .proof{padding:64px 0 72px}
+    .flow{margin:32px auto 28px}
+    .cta-center{margin-top:32px}
+    .clarity{padding:64px 0}
+    .clarity-grid{margin-top:28px}
+    .clar{display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:14px;padding:22px 0}
+    .clar .n{grid-row:span 2;font-size:40px;margin:0}
+    .clar h3{font-size:17px!important;margin-bottom:6px}
+    .clar p{font-size:15px}
+    .bio{padding-top:40px}
+    .bio-big{display:none}
+    .bio-photo{min-height:0;height:440px;margin:0 -24px}
+    .bio-photo img{border-radius:0}
+    .bio-text{padding-bottom:110px}
+    .bio p{font-size:16px}
+    footer{padding-bottom:100px}
+    .sticky-cta{display:block;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(0deg,rgba(5,7,15,.98) 60%,rgba(5,7,15,0));transform:translateY(110%);transition:transform .3s ease}
+    .sticky-cta.show{transform:none}
+    .sticky-cta .btn{padding:15px 18px}
+  }
+  footer{background:#03040a;border-top:1px solid rgba(255,255,255,.06);text-align:center;color:#5d6478;font-size:12.5px;padding:26px 16px}
+
+  /* ===== REVEAL ===== */
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  /* ===== RESPONSIVO ===== */
+  @media (max-width:900px){
+    .foryou .wrap,.bio .wrap{grid-template-columns:1fr}
+    .foryou-photo{max-width:420px;aspect-ratio:1/1;margin:0 auto}
+    .bio-photo{min-height:420px;order:-1}
+    .bio-text{padding-bottom:80px}
+    .proof-grid{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:720px){
+    .topbar{font-size:11px;padding:8px 12px}
+    .hero{min-height:calc(100svh - 34px);flex-direction:column;align-items:stretch}
+    .hero-photo{position:relative;inset:auto;width:100%;height:auto;flex:1 1 auto;min-height:200px;max-height:62svh;background-position:center 15%;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}
+    .hero-photo::after{display:none}
+    .hero .wrap{margin-top:-56px}
+    .hero-text{padding:0 0 28px;text-align:center;margin:0 auto}
+    .tag{margin-bottom:12px;font-size:10px;padding:6px 10px;letter-spacing:.1em}
+    .hero h1{font-size:27px;margin-bottom:10px}
+    .hero .lead{font-size:14px;margin-bottom:16px}
+    .hero .sub{display:none}
+    .warn{font-size:11px;margin:12px auto 0;justify-content:center;text-align:left}
+    .btn{width:100%;padding:17px 20px;font-size:14px}
+    .numbers{padding:70px 0 20px}
+    .numbers-grid{grid-template-columns:1fr;gap:26px}
+    .num{border-left:0}
+    .proof{padding:50px 0 80px}
+    .proof-grid{grid-template-columns:1fr 1fr;gap:10px}
+    .foryou{padding:70px 0}
+    .foryou h2{text-align:center}
+    .checks li{font-size:15px}
+    .clarity{padding:80px 0}
+    .clarity-grid{grid-template-columns:1fr;border-top:0;margin-top:40px}
+    .clar{border-left:0;border-top:1px solid rgba(255,255,255,.08);padding:30px 4px}
+    .attention{padding:80px 0}
+    .attention-bg{opacity:.18;background-size:cover;background-position:center;-webkit-mask-image:none;mask-image:none}
+    .attention-text{text-align:center;margin:0 auto}
+    .bio{padding-top:60px}
+    .bio-text{text-align:left}
+    .bio-photo{min-height:380px}
+  }
+  @media (prefers-reduced-motion:reduce){.btn,.marquee-track{animation:none}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- ======================================================
+     LINK DE AGENDAMENTO: troque o href="#agendar" de todos
+     os botões pelo link real (formulário, Calendly, WhatsApp).
+     Basta editar a constante LINK_AGENDAMENTO no final da página.
+     ====================================================== -->
+
+<div class="topbar"><b>EXCLUSIVO PARA TERAPEUTAS</b> QUE DESEJAM CRESCER E ESCALAR NO DIGITAL</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-photo" role="img" aria-label="Daniela Campanholo palestrando"></div>
+  <div class="wrap">
+    <div class="hero-text">
+      <span class="tag">100% gratuito com estrategista digital</span>
+      <h1>Sessão Estratégica Individual <span>de Expansão Digital para Terapeutas</span></h1>
+      <p class="lead">Em uma <b>reunião individual</b>, você vai descobrir os <span class="hl">próximos passos</span> para transformar seu conhecimento terapêutico em um <b>negócio digital lucrativo</b>, aumentando seu faturamento sem depender exclusivamente dos atendimentos individuais.</p>
+      <p class="sub">Você também vai entender quais são os pontos cegos que estão impedindo o crescimento do seu negócio e como estruturar novas fontes de receita utilizando o conhecimento que você já possui.</p>
+      <a href="#agendar" class="btn js-cta">Quero minha sessão agora
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Daniela Campanholo</span><span>✦</span><span>Sessão Estratégica</span><span>✦</span><span>Expansão Digital</span><span>✦</span><span>Daniela Campanholo</span><span>✦</span><span>Sessão Estratégica</span><span>✦</span><span>Expansão Digital</span><span>✦</span><span>Daniela Campanholo</span><span>✦</span><span>Sessão Estratégica</span><span>✦</span><span>Expansão Digital</span><span>✦</span><span>Daniela Campanholo</span><span>✦</span><span>Sessão Estratégica</span><span>✦</span><span>Expansão Digital</span><span>✦</span>
+  </div>
+</div>
+
+<!-- VOCÊ VAI -->
+<section class="clarity">
+  <div class="wrap">
+    <h2 class="section-title reveal">Nessa <span>sessão estratégica</span>, você vai:</h2>
+    <div class="clarity-grid">
+      <div class="clar reveal">
+        <div class="n">01</div>
+        <h3>Conhecer o método</h3>
+        <p>Conhecer a estrutura estratégica que utilizo para transformar conhecimento terapêutico em produtos digitais, funis de vendas e negócios escaláveis.</p>
+      </div>
+      <div class="clar reveal">
+        <div class="n">02</div>
+        <h3>Descobrir seus pontos cegos</h3>
+        <p>Identificar o que está impedindo você de avançar no digital e alcançar um novo patamar de faturamento.</p>
+      </div>
+      <div class="clar reveal">
+        <div class="n">03</div>
+        <h3>Receber um direcionamento personalizado</h3>
+        <p>Entender qual é o modelo de negócio mais adequado para o seu momento, considerando sua experiência, seu conhecimento e seus objetivos financeiros.</p>
+      </div>
+    </div>
+    <div class="cta-center">
+      <a href="#agendar" class="btn js-cta">Quero minha sessão agora
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTADOS -->
+<section class="proof">
+  <div class="wrap">
+    <div class="center"><span class="pill">Resultados</span></div>
+    <h2 class="section-title reveal">Já imaginou ter <span>resultados como esses?</span></h2>
+    <p class="proof-sub reveal">Terapeutas que expandiram sua atuação, desenvolveram produtos digitais e descobriram novas possibilidades de faturamento através do digital.</p>
+    <div class="flow reveal" aria-label="Anúncio, formulário, WhatsApp, venda"><div class="flow-step"><div class="flow-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M9 10l5-2v8l-5-2zM9 10v4"/><path d="M11 19h2"/></svg></div><span>Anúncio</span></div><span class="flow-arrow">→</span><div class="flow-step"><div class="flow-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h7M9 12h7M9 16h7"/><circle cx="7" cy="8" r=".6"/><circle cx="7" cy="12" r=".6"/><circle cx="7" cy="16" r=".6"/></svg></div><span>Formulário</span></div><span class="flow-arrow">→</span><div class="flow-step"><div class="flow-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5z"/><path d="M9 9c.5 2.5 2.5 4.5 5 5l1-1.5-2-1-1 .8c-.8-.4-1.4-1-1.8-1.8l.8-1-1-2z"/></svg></div><span>WhatsApp</span></div><span class="flow-arrow">→</span><div class="flow-step"><div class="flow-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M14.5 9.5c-.4-.9-1.3-1.5-2.5-1.5-1.4 0-2.5.8-2.5 2s1.1 1.7 2.5 2 2.5.8 2.5 2-1.1 2-2.5 2c-1.2 0-2.1-.6-2.5-1.5M12 6.5V8M12 16v1.5"/></svg></div><span>Venda</span></div></div>
+    <div class="cases">
+      <figure class="case reveal" tabindex="0" role="button" aria-label="Ampliar case"><img src="case-marcia.webp" alt="Case Marcia Gregório, terapia em grupo de astrologia: R$ 945 em anúncio, R$ 10.087 em atendimentos" loading="lazy"></figure>
+      <figure class="case reveal" tabindex="0" role="button" aria-label="Ampliar case"><img src="case-rafael.webp" alt="Case Rafael, hipnose: R$ 3.089 em anúncio, R$ 12.000 em atendimentos" loading="lazy"></figure>
+      <figure class="case reveal" tabindex="0" role="button" aria-label="Ampliar case"><img src="case-alessandra.webp" alt="Case Alessandra, ortodontista: R$ 703,25 em anúncio, R$ 7.500 em atendimentos" loading="lazy"></figure>
+    </div>
+    <p class="zoom-hint">Toque em um case para ampliar</p>
+    <div class="cta-center">
+      <a href="#agendar" class="btn js-cta">Quero expandir meu negócio
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- BIO -->
+<section class="bio">
+  <div class="bio-big" aria-hidden="true">Dani<br>Campa<br>nholo</div>
+  <div class="wrap">
+    <div class="bio-text reveal">
+      <p class="kicker">Quem será sua mentora?</p>
+      <h2>Sou <span>Daniela Campanholo</span>,</h2>
+      <p class="bio-role">estrategista digital e especialista em negócios terapêuticos.</p>
+      <p>Há <b>mais de 7 anos</b> atuo no mercado digital, estruturando estratégias de crescimento, vendas e lançamentos no nicho terapêutico.</p>
+      <div class="stats">
+        <div><strong>R$ 6,7 mi</strong><small>em faturamento nos projetos de que participei</small></div>
+        <div><strong>R$ 1,4 mi</strong><small>gerenciados em tráfego pago</small></div>
+        <div><strong>38</strong><small>lançamentos digitais</small></div>
+      </div>
+      <p>Ao longo dessa trajetória, participei de projetos que ultrapassaram <b>R$ 6,7 milhões em faturamento</b>, gerenciei mais de <b>R$ 1,4 milhão em investimentos em tráfego pago</b> e participei de <b>38 lançamentos digitais</b>.</p>
+      <p>Depois de anos nos bastidores de grandes operações, decidi compartilhar com terapeutas aquilo que aprendi construindo negócios digitais na prática.</p>
+      <p>Hoje, minha missão é ajudar terapeutas a transformarem seu conhecimento em <b>negócios lucrativos, prósperos e capazes de impactar cada vez mais pessoas</b>.</p>
+      <p class="quote">Você não precisa escolher entre viver o seu propósito e prosperar financeiramente.</p>
+      <a href="#agendar" class="btn js-cta">Quero minha sessão agora
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+      </a>
+    </div>
+    <div class="bio-photo reveal"><img src="dani-bio.webp" alt="Retrato de Daniela Campanholo"></div>
+  </div>
+</section>
+
+<div class="sticky-cta" id="stickyCta" aria-hidden="true">
+  <a href="#agendar" class="btn js-cta" tabindex="-1">Quero minha sessão agora
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+  </a>
+</div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Case ampliado"><button class="lb-close" aria-label="Fechar">×</button><div class="lb-scroll"><img alt=""></div><p class="lb-tip">Arraste para o lado para ver tudo</p></div>
+
+<footer>Daniela Campanholo · Beetube © 2026 — Todos os direitos reservados.</footer>
+
+<script>
+  // >>> Coloque aqui o link real de agendamento <<<
+  const LINK_AGENDAMENTO = "#agendar";
+  document.querySelectorAll('.js-cta').forEach(a => {
+    a.href = LINK_AGENDAMENTO;
+    if (/^https?:/.test(LINK_AGENDAMENTO)) { a.target = "_blank"; a.rel = "noopener"; }
+  });
+
+  // Animação de entrada
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => {
+    es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: .15 }) : null;
+  document.querySelectorAll('.reveal').forEach(el => io ? io.observe(el) : el.classList.add('in'));
+
+  // CTA fixo no mobile: aparece quando nenhum outro botão está na tela
+  const sticky = document.getElementById('stickyCta');
+  const hero = document.querySelector('.hero');
+  const ctas = [...document.querySelectorAll('.js-cta')].filter(a => !sticky.contains(a));
+  const seen = new Set(); let pastHero = false;
+  const upd = () => sticky.classList.toggle('show', pastHero && seen.size === 0);
+  if ('IntersectionObserver' in window) {
+    const ctaObs = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? seen.add(e.target) : seen.delete(e.target)); upd(); });
+    ctas.forEach(a => ctaObs.observe(a));
+    const heroObs = new IntersectionObserver(([e]) => { pastHero = !e.isIntersecting; upd(); });
+    heroObs.observe(hero);
+  }
+
+  // Ampliar cases
+  const lb = document.getElementById('lightbox'), lbImg = lb.querySelector('img');
+  const openLb = f => { const i = f.querySelector('img'); lbImg.src = i.src; lbImg.alt = i.alt; lb.classList.add('open'); document.body.style.overflow = 'hidden'; sticky.style.visibility = 'hidden'; };
+  const closeLb = () => { lb.classList.remove('open'); document.body.style.overflow = ''; sticky.style.visibility = ''; };
+  document.querySelectorAll('.case').forEach(f => {
+    f.addEventListener('click', () => openLb(f));
+    f.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLb(f); } });
+  });
+  lb.addEventListener('click', e => { if (!e.target.closest('.lb-scroll')) closeLb(); });
+  lb.querySelector('.lb-close').addEventListener('click', closeLb);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+</script>
+</body>
+</html>
