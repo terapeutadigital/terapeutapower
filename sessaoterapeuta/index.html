@@ -196,7 +196,7 @@
     .sticky-cta .btn{padding:15px 18px}
   }
   /* ===== FORMULÁRIO EM ETAPAS ===== */
-  .lead{padding:100px 0 110px;background:linear-gradient(180deg,#0a1330 0%,#141414 30%,#1c1c1c 100%);text-align:center;scroll-margin-top:0}
+  .form-sec{padding:100px 0 110px;background:linear-gradient(180deg,#0a1330 0%,#141414 30%,#1c1c1c 100%);text-align:center;scroll-margin-top:0}
   .lead-title{font-size:clamp(30px,4.2vw,48px);font-weight:400;color:var(--orange2);line-height:1.12;letter-spacing:-.01em;max-width:820px;margin:0 auto}
   .lead-title b{font-weight:800;color:var(--orange)}
   .lead-sub{color:#d9dde8;font-size:17px;max-width:540px;margin:16px auto 0}
@@ -234,7 +234,7 @@
   .msf-done h3{font-size:28px;color:#fff;margin-bottom:10px}
   .msf-done p{color:#cfd5e4;font-size:17px}
   @media (max-width:720px){
-    .lead{padding:70px 0 120px}
+    .form-sec{padding:70px 0 120px}
     .lead-title{font-size:30px}
     .lead-sub{font-size:15.5px}
     .msf{margin-top:34px}
@@ -399,7 +399,7 @@
 </section>
 
 <!-- FORMULÁRIO -->
-<section class="lead" id="formulario">
+<section class="form-sec" id="formulario">
   <div class="wrap">
     <h2 class="lead-title reveal">Agende sua <b>Sessão Estratégica gratuita</b></h2>
     <p class="lead-sub reveal">Preencha o formulário abaixo para participar da Sessão Estratégica Individual de Expansão Digital para Terapeutas.</p>
@@ -571,10 +571,10 @@
     show(0);
 
     // Botão fixo some quando o formulário está na tela
-    const lead = document.getElementById('formulario');
+    const formSec = document.getElementById('formulario');
     if ('IntersectionObserver' in window) {
-      const leadObs = new IntersectionObserver(([en]) => { if (en.isIntersecting) seen.add(lead); else seen.delete(lead); upd(); });
-      leadObs.observe(lead);
+      const leadObs = new IntersectionObserver(([en]) => { if (en.isIntersecting) seen.add(formSec); else seen.delete(formSec); upd(); });
+      leadObs.observe(formSec);
     }
   }
 </script>
