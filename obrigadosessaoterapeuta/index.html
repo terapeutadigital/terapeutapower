@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Inscrição recebida | Sessão Estratégica · Daniela Campanholo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#05070f;--blue:#1f6bff;--blue-glow:#3d8bff;--orange:#f7881f;--orange2:#ffb347;--text:#e9ecf5;--muted:#9aa3ba;--green:#13e07d;--green2:#5fe08a}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{overflow-x:hidden}
+  body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+  .wrap{width:100%;max-width:1140px;margin:0 auto;padding:0 24px}
+  .hl{color:var(--orange)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(180deg,var(--green2),#2fbf5b);color:#04140a;font-weight:800;font-size:15px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;padding:18px 34px;border-radius:999px;animation:pulse 1.8s infinite;transition:transform .2s;text-align:center}
+  .btn:hover{transform:translateY(-2px) scale(1.02)}
+  .btn svg{width:20px;height:20px;flex:none}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(47,191,91,.55),0 10px 30px rgba(47,191,91,.25)}70%{box-shadow:0 0 0 18px rgba(47,191,91,0),0 10px 30px rgba(47,191,91,.25)}100%{box-shadow:0 0 0 0 rgba(47,191,91,0),0 10px 30px rgba(47,191,91,.25)}}
+  .btn:focus-visible{outline:3px solid var(--orange2);outline-offset:3px}
+
+  /* HERO */
+  .hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 72% 45%,rgba(31,107,255,.38),transparent 58%),linear-gradient(180deg,#060a18,#05070f)}
+  .hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 120px,rgba(61,139,255,.06) 120px 122px);pointer-events:none}
+  .hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr 1fr;align-items:end;gap:20px;min-height:600px}
+  .hero-text{padding:80px 0;align-self:center}
+  .hero h1{font-size:clamp(32px,4vw,48px);line-height:1.1;font-weight:800;letter-spacing:-.02em;margin-bottom:22px}
+  .hero h1 .ok{display:inline-flex;vertical-align:middle;width:1em;height:1em;border-radius:50%;background:var(--green);align-items:center;justify-content:center;margin:0 .12em .1em;box-shadow:0 0 24px rgba(19,224,125,.6)}
+  .hero h1 .ok svg{width:.58em;height:.58em}
+  .quote{border-left:4px solid var(--orange);padding-left:16px;font-size:18px;font-style:italic;color:#e5e9f3;max-width:460px}
+  .quote b{color:#fff;font-style:normal}
+  .steps-mini{margin-top:30px;display:flex;flex-direction:column;gap:12px;max-width:460px}
+  .steps-mini li{list-style:none;display:flex;gap:12px;align-items:flex-start;font-size:15px;color:#c9d0e0}
+  .steps-mini .dot{flex:0 0 26px;height:26px;border-radius:50%;background:rgba(247,136,31,.15);border:1.5px solid var(--orange);color:var(--orange);font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center}
+  .hero-visual{position:relative;align-self:stretch;min-height:520px}
+  .shape{position:absolute;border-radius:28px;transform:skewX(-22deg)}
+  .shape.o{right:6%;top:14%;width:34%;height:62%;background:linear-gradient(160deg,var(--orange2),var(--orange) 55%,#e0560a);box-shadow:0 0 60px rgba(247,136,31,.35)}
+  .shape.b{left:14%;bottom:-4%;width:30%;height:58%;background:linear-gradient(160deg,var(--blue-glow),#1338a8);box-shadow:0 0 60px rgba(61,139,255,.45);opacity:.95}
+  .glow-line{position:absolute;top:-10%;bottom:-10%;width:3px;background:linear-gradient(180deg,transparent,#8fc0ff,transparent);transform:skewX(-22deg);box-shadow:0 0 18px #3d8bff;opacity:.8}
+  .glow-line.l1{left:6%}.glow-line.l2{right:2%}
+  .hero-visual img{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:96%;max-height:560px;width:auto;z-index:2;filter:drop-shadow(0 20px 40px rgba(0,0,0,.5));-webkit-mask-image:linear-gradient(180deg,#000 82%,transparent 100%),linear-gradient(270deg,transparent 0,#000 6%);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,#000 82%,transparent 100%),linear-gradient(270deg,transparent 0,#000 6%);mask-composite:intersect}
+
+  .marquee{background:var(--orange);overflow:hidden;white-space:nowrap;padding:12px 0;position:relative;z-index:3}
+  .marquee-track{display:inline-block;animation:scroll 28s linear infinite}
+  .marquee span{font-weight:800;font-size:14px;letter-spacing:.22em;color:#1a0d00;text-transform:uppercase;padding:0 22px}
+  @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* PULAR PARA O WHATSAPP */
+  .skip{background:#fff;color:#0b0f1c;text-align:center;padding:80px 0}
+  .skip h2{font-size:clamp(24px,3vw,34px);font-weight:800;line-height:1.2;text-transform:uppercase;max-width:760px;margin:0 auto 32px;letter-spacing:-.01em}
+  .skip h2 span{color:var(--orange)}
+
+  /* PRIORIDADE */
+  .priority{position:relative;text-align:center;padding:100px 0;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,rgba(247,136,31,.16),transparent 60%),#06080f}
+  .priority h2{font-size:clamp(34px,4.6vw,54px);font-weight:800;line-height:1.08;letter-spacing:-.02em;margin-bottom:28px}
+  .priority h2 span{color:var(--orange)}
+  .priority p{max-width:560px;margin:0 auto 18px;font-size:17px;color:#cfd5e4}
+  .priority p b{color:#fff}
+  .priority p .hl{font-weight:700}
+
+  /* WHATSAPP PRIORITÁRIO */
+  .wpp{position:relative;overflow:hidden;padding:100px 0;background:radial-gradient(ellipse at 75% 50%,rgba(19,224,125,.22),transparent 55%),linear-gradient(180deg,#04120b,#03070a)}
+  .wpp .wrap{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:40px}
+  .wpp h2{font-size:clamp(28px,3.4vw,40px);font-weight:800;line-height:1.12;text-transform:uppercase;margin-bottom:16px}
+  .wpp h2 span{color:var(--green)}
+  .wpp p{font-size:17px;color:#d4dbe6;margin-bottom:30px;max-width:520px}
+  .wpp-icon{justify-self:center;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#7dffb6,#13e07d 45%,#078a47);display:flex;align-items:center;justify-content:center;box-shadow:0 0 80px rgba(19,224,125,.55),inset 0 -12px 30px rgba(0,0,0,.25);animation:float 4s ease-in-out infinite}
+  .wpp-icon svg{width:120px;height:120px}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+
+  footer{background:#03040a;border-top:1px solid rgba(255,255,255,.06);text-align:center;color:#5d6478;font-size:12.5px;padding:26px 16px}
+
+  @media (max-width:860px){
+    .hero .wrap{grid-template-columns:1fr;min-height:0;gap:0}
+    .hero-visual{order:-1;min-height:0;height:380px}
+    .hero-visual img{height:100%}
+    .hero-text{padding:28px 0 56px;text-align:center}
+    .quote{margin:0 auto;text-align:left}
+    .steps-mini{margin:26px auto 0;text-align:left}
+    .wpp .wrap{grid-template-columns:1fr;text-align:center}
+    .wpp p{margin-left:auto;margin-right:auto}
+    .wpp-icon{order:-1;width:150px;height:150px}
+    .wpp-icon svg{width:84px;height:84px}
+  }
+  @media (max-width:600px){
+    .hero-visual{height:330px}
+    .hero h1{font-size:30px}
+    .quote{font-size:16px}
+    .skip,.priority,.wpp{padding:64px 0}
+    .skip h2{font-size:22px}
+    .priority h2{font-size:32px}
+    .priority p,.wpp p{font-size:16px}
+    .btn{width:100%;padding:17px 18px;font-size:14px}
+  }
+  @media (prefers-reduced-motion:reduce){.btn,.marquee-track,.wpp-icon{animation:none}}
+</style>
+</head>
+<body>
+
+<!-- ======================================================
+     NÚMERO DO WHATSAPP: edite a constante WHATSAPP_NUMERO
+     no final da página (só números, com 55 + DDD).
+     ====================================================== -->
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <h1><span id="nomeLead"></span><span id="suaTxt">Sua</span> inscrição foi<span class="ok" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#04140a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span> recebida com sucesso!</h1>
+      <p class="quote">Nossa equipe vai entrar em contato <b>pelo WhatsApp</b> em alguns instantes para agendar a sua Sessão Estratégica.</p>
+      <ul class="steps-mini">
+        <li><span class="dot">1</span><span>Fique de olho no seu WhatsApp e salve o nosso contato.</span></li>
+        <li><span class="dot">2</span><span>Responda à nossa mensagem para escolher o melhor horário.</span></li>
+        <li><span class="dot">3</span><span>Participe da sessão no horário marcado, com calma e sem interrupções.</span></li>
+      </ul>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <span class="glow-line l1"></span><span class="glow-line l2"></span>
+      <span class="shape b"></span><span class="shape o"></span>
+      <img src="dani-obrigado.webp" alt="">
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Daniela Campanholo</span><span>✦</span><span>Sessão Estratégica</span><span>✦</span><span>Expansão Digital</span><span>✦</span><span>Daniela Campanholo</span><span>✦</span><span>Sessão Estratégica</span><span>✦</span><span>Expansão Digital</span><span>✦</span><span>Daniela Campanholo</span><span>✦</span><span>Sessão Estratégica</span><span>✦</span><span>Expansão Digital</span><span>✦</span><span>Daniela Campanholo</span><span>✦</span><span>Sessão Estratégica</span><span>✦</span><span>Expansão Digital</span><span>✦</span>
+  </div>
+</div>
+
+<section class="skip">
+  <div class="wrap">
+    <h2>Caso queira pular para o seu atendimento direto no WhatsApp, <span>clique no botão abaixo:</span></h2>
+    <a href="#" class="btn js-wpp">Quero priorizar meu atendimento</a>
+  </div>
+</section>
+
+<section class="priority">
+  <div class="wrap">
+    <h2>Nosso atendimento é<br>por <span>ordem de prioridade.</span></h2>
+    <p>As vagas para a <b>Sessão Estratégica Individual</b> são limitadas e agendadas <b>por ordem de contato</b>.</p>
+    <p>Quanto antes você falar com a nossa equipe, antes garante o seu horário para descobrir os <span class="hl">próximos passos para transformar seu conhecimento em um negócio digital lucrativo</span>.</p>
+  </div>
+</section>
+
+<section class="wpp">
+  <div class="wrap">
+    <div>
+      <h2>Quer ter atendimento prioritário com a <span>nossa equipe?</span></h2>
+      <p>Clique no botão abaixo e fale direto com o nosso time pelo WhatsApp oficial:</p>
+      <a href="#" class="btn js-wpp">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+        Falar com o time agora no WhatsApp
+      </a>
+    </div>
+    <div class="wpp-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="#fff"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+    </div>
+  </div>
+</section>
+
+<footer>Daniela Campanholo · Beetube © 2026 — Todos os direitos reservados.</footer>
+
+<script>
+  // >>> Número do WhatsApp (55 + DDD + número, só dígitos) <<<
+  const WHATSAPP_NUMERO = "5511951761847";
+  const MENSAGEM = "Olá! Acabei de me inscrever e quero saber mais sobre a Sessão Estratégica de Expansão Digital!";
+  {
+    const link = WHATSAPP_NUMERO ? "https://api.whatsapp.com/send/?phone=" + WHATSAPP_NUMERO + "&text=" + encodeURIComponent(MENSAGEM) : "#";
+    document.querySelectorAll('.js-wpp').forEach(a => {
+      a.href = link;
+      if (WHATSAPP_NUMERO) { a.target = "_blank"; a.rel = "noopener"; }
+    });
+    // Primeiro nome de quem acabou de preencher o formulário
+    try {
+      const n = sessionStorage.getItem('sessao_nome');
+      if (n) { document.getElementById('nomeLead').textContent = n + ', '; document.getElementById('suaTxt').textContent = 'sua'; }
+    } catch (_) {}
+  }
+</script>
+</body>
+</html>
